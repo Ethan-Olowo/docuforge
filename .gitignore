@@ -1,0 +1,8 @@
+libs.zip
+dist/
+build/
+*.log
+.DS_Store
+.vscode/
+__pycache__/
+ui.spec
